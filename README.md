@@ -18,4 +18,5 @@ python -m uv pip install -p .venv scikit-learn==0.24.1 numpy==1.23.5 pandas==1.5
 The app opens at `http://localhost:8501`. Press `Ctrl + C` to stop it.
 
 # Output
-<img width="438" height="622" alt="image" src="https://github.com/user-attachments/assets/716042cb-ebea-4679-a3a0-3352f24664fe" />
+<img width="628" height="897" alt="Screenshot 2026-12-21 103236" src="https://github.com/user-attachments/assets/878b5659-b9bb-4221-947c-69eb6e79a686" />
+
